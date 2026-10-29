@@ -38,7 +38,7 @@ Advisor: Assoc. Prof. Huiping Zhuang, Shien-Ming Wu School of Intelligent Engine
 <img src="assets/section-projects.svg?v=serif-3" alt="Selected Research Projects" width="900">
 
 ### NeurIPS 2026 RoboSyn Challenge
-**August–October 2026 · Ongoing**  
+**August–October 2026 · MIAA-HCC · Finalist, #11**<br>
 Zepeng Lin, Yifan Liu, Wei Shan, Yinuo Ge, Muyang Li
 [Challenge website](https://robosyn-bench.net/) · [Code](https://github.com/innovationasuna/RoboSynChallenge_MIAA-HCC) · [Checkpoints](https://huggingface.co/innovationasuna/robosynchallenge-checkpoint)
 
@@ -88,8 +88,7 @@ School of Mechanical and Automotive Engineering · B.Eng. candidate
 
 
 - **2026.08:** National Safety Science and Engineering Practice Innovation Competition (Software Track), **National Third Prize** | Team Lead
-- **2025.09:** “Shenzhen Cup” Mathematical Modeling Challenge, **Guangdong Region Third Prize** | Team Lead
-- **2025.12:** National Undergraduate Mathematical Contest in Modeling, **Guangdong Merit Award** | Core Member
-- **2026–present:** Computer Science Student Research Program (SRP) | Core Member
+- **2026.05:** ICRA 2026 LeHome Challenge (Simulation), **Global #17** | Ebtech-MIAA
+- **2026.10:** NeurIPS 2026 RoboSyn Challenge (Simulation), **Global #11** | MIAA-HCC
 - **2026–present:** Undergraduate Innovation Training Project, **National-level project approval** | Core Member
 - **2025–2026:** Undergraduate Innovation Training Project, **National-level project approval** | Core Member
