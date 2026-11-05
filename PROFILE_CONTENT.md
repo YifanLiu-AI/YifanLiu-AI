@@ -20,7 +20,7 @@ My work focuses on robot learning, simulation-to-real workflows, and bimanual an
 
 <img src="assets/sjtu-emblem-red.png" alt="Shanghai Jiao Tong University" height="28"> &nbsp; **Shanghai Jiao Tong University · DengLab**
 
-Intern @ SJTU &nbsp; · &nbsp; **October 2026–present**  
+Intern @ SJTU &nbsp; · &nbsp; **Oct. 2026**<br>
 Advisor: Assoc. Prof. Zhijie Deng, School of Computer Science, Shanghai Jiao Tong University.
 
 <img src="assets/sysu-emblem.png" alt="Sun Yat-sen University emblem" height="28"> &nbsp; **Shenzhen Loop Area Institute · RAPID Lab**

@@ -11,7 +11,7 @@
 
 <div>
 <img src="assets/section-experience-compact.svg" alt="Experience" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/sjtu-denglab-mobile-intern-mono-type.svg"><img src="assets/serif-compact/sjtu-denglab-intern-mono-type.svg" alt="Shanghai Jiao Tong University · DengLab Intern @ SJTU · October 2026–present Advisor: Assoc. Prof. Zhijie Deng, School of Computer Science, Shanghai Jiao Tong University." width="900"></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/sjtu-denglab-mobile-intern-mono-type.svg?v=sjtu-date-20261105"><img src="assets/serif-compact/sjtu-denglab-intern-mono-type.svg?v=sjtu-date-20261105" alt="Shanghai Jiao Tong University · DengLab Intern @ SJTU · Oct. 2026 Advisor: Assoc. Prof. Zhijie Deng, School of Computer Science, Shanghai Jiao Tong University." width="900"></picture>
 <br>
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/slai-icon-slai-mobile-intern-mono-type.svg"><img src="assets/serif-compact/slai-icon-slai-intern-mono-type.svg" alt="Shenzhen Loop Area Institute · RAPID Lab Intern @ SLAI · June–September 2026 Advisor: Prof. Hui Cheng, School of Computer Science and Engineering, Sun Yat-sen University." width="900"></picture>
 <br>
