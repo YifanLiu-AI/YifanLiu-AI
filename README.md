@@ -66,23 +66,3 @@ I built the teleoperation, data collection and imitation learning pipeline for e
 I developed a training and evaluation loop for bimanual garment folding. On long-sleeve training scenarios, tuning data augmentation improved success from 76.7% to 86.7%.
 
 [Official challenge](https://github.com/lehome-official/lehome-challenge) · [Code](https://github.com/YifanLiu-AI/lehome-challenge)
-
-<img src="assets/section-skills-compact.svg" alt="Skills" width="900">
-
-- **Simulation & Robot Learning:** Isaac Lab / Isaac Sim, π0.5, Diffusion Policy, SFT, RFT, data flywheels.
-- **Real Robots:** Real-to-real, real-to-sim, SpaceMouse teleoperation & data collection, dex-retargeting.
-- **Robot platforms** · LeRobot SO-101, AgileX PiPER, UR5e and Wuji Hand1.
-- **Agent Collaboration:** Claude Code, Codex.
-
-<img src="assets/section-education-compact.svg" alt="Education" width="900">
-
-**South China University of Technology**<br>
-School of Mechanical and Automotive Engineering · B.Eng. candidate<br>
-**September 2024–June 2028 (expected)**
-
-- **Dec 2026** · NeurIPS RoboSyn Challenge, 3rd worldwide in the real-robot finals · MIAA-HCC
-- **Oct 2026** · NeurIPS RoboSyn Challenge, 11th worldwide in simulation · MIAA-HCC
-- **Aug 2026** · National Safety Science and Engineering Practice Innovation Competition, Software Track · National Third Prize · Team lead
-- **May 2026** · ICRA LeHome Challenge, 17th worldwide in simulation · Ebtech-MIAA
-- **2026–present** · Undergraduate Innovation Training Project · National-level approval · Core member
-- **2025–2026** · Undergraduate Innovation Training Project · National-level approval · Core member
