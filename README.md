@@ -1,51 +1,88 @@
 <p><img src="assets/header-halftone-floating.svg" alt="Yifan Liu — Robot learning and manipulation" width="900"></p>
 
-<p><a href="https://yifanliu-ai.github.io"><img src="assets/serif-compact/link-website.svg" alt="Website" height="20"></a> &nbsp; <a href="https://wui.me/blog"><img src="assets/serif-compact/link-blog.svg" alt="Research blog" height="20"></a> &nbsp; <a href="mailto:yifanliu.ai@gmail.com"><img src="assets/serif-compact/link-email.svg" alt="Email" height="20"></a></p>
+[Website](https://yifanliu-ai.github.io/) · [Email](mailto:yifanliu.ai@gmail.com) · [Research details](https://github.com/YifanLiu-AI/YifanLiu-AI/blob/main/PROFILE_CONTENT.md)
 
-<div>
-<img src="assets/section-about-compact.svg" alt="About" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/about-mobile.svg"><img src="assets/serif-compact/about.svg" alt="I&#x27;m a B.Eng. student in the School of Mechanical and Automotive Engineering, South China University of Technology (SCUT), with an expected graduation date of June 2028. My work focuses on robot learning, simulation-to-real workflows, and bimanual and dexterous manipulation. I build and evaluate policies, investigate task failures, and develop teleoperation and rollout-data pipelines." width="900"></picture>
-<br>
-</div>
-<br>
+<img src="assets/section-about-compact.svg" alt="About" width="900">
 
-<div>
-<img src="assets/section-experience-compact.svg" alt="Experience" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/sjtu-denglab-mobile-intern-mono-type.svg?v=sjtu-date-20261105"><img src="assets/serif-compact/sjtu-denglab-intern-mono-type.svg?v=sjtu-date-20261105" alt="Shanghai Jiao Tong University · DengLab Intern @ SJTU · Oct. 2026 Advisor: Assoc. Prof. Zhijie Deng, School of Computer Science, Shanghai Jiao Tong University." width="900"></picture>
-<br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/slai-icon-slai-mobile-intern-mono-type.svg"><img src="assets/serif-compact/slai-icon-slai-intern-mono-type.svg" alt="Shenzhen Loop Area Institute · RAPID Lab Intern @ SLAI · June–September 2026 Advisor: Prof. Hui Cheng, School of Computer Science and Engineering, Sun Yat-sen University." width="900"></picture>
-<br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/scut-miaa-mobile-intern-mono-type.svg"><img src="assets/serif-compact/scut-miaa-intern-mono-type.svg" alt="South China University of Technology · MIAA Lab Intern @ SCUT · November 2025–May 2026 Advisor: Assoc. Prof. Huiping Zhuang, Shien-Ming Wu School of Intelligent Engineering." width="900"></picture>
-<br>
-</div>
-<br>
+I'm a mechanical engineering undergraduate at **South China University of Technology** (Class of 2028). I work on **robot manipulation**. I'm interested in how agents can use vision-language-action models as tools to control robots.
 
-<div>
-<img src="assets/section-projects-compact.svg" alt="Projects" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/robosyn-mobile-cv-sync.svg?v=honors-20261029"><img src="assets/serif-compact/robosyn-cv-sync.svg?v=honors-20261029" alt="NeurIPS 2026 RoboSyn Challenge August–October 2026 · MIAA-HCC · Finalist, #11 Zepeng Lin, Yifan Liu, Wei Shan, Yinuo Ge, Muyang Li Synthetic trajectory-driven bimanual manipulation: The challenge provides 1,000 synthetic demonstrations for each of 10 tasks; the organizers introduce domain randomization during training and evaluation to reduce the sim-to-real gap. Failure-stage diagnosis: Trained π0.5 baselines across all 10 tasks using four H100 GPUs and an RTX 4090. Sparse rewards made failure stages difficult to identify; added rollout sensors and subtask checks to localize the main failures in low-success-rate tasks. Mixer Operating: Traced pressing failures through raw data, normalization, and control; found 195/1,000 demonstrations with action/state values outside the current joint limits. Removed incompatible demonstrations and applied ISR-based trajectory frame selection; under random seeds, success improved from 78.3% (47/60) to 93.3% (56/60). Manipulate Pipette: Used motion planning as the primary controller, with lateral residual corrections from online π0.5 predictions added to the downward plan to address insufficient pressing depth. In a paired evaluation on 60 frozen random development scenarios, success rate increased from 78.3% (47/60) to 96.7% (58/60)." width="900"></picture>
-<br>
-<a href="https://robosyn-bench.net/"><img src="assets/serif-compact/link-robosyn-0.svg" alt="Challenge website" height="20"></a> &nbsp; <a href="https://github.com/innovationasuna/RoboSynChallenge_MIAA-HCC"><img src="assets/serif-compact/link-lehome-1.svg" alt="Code" height="20"></a> &nbsp; <a href="https://huggingface.co/innovationasuna/robosynchallenge-checkpoint"><img src="assets/serif-compact/link-robosyn-checkpoints.svg" alt="Checkpoints" height="20"></a><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/wrist-mobile-cv-sync-clean.svg"><img src="assets/serif-compact/wrist-cv-sync-clean.svg" alt="TwinPath Wrist June–September 2026 · ICRA 2027 submission, under review; second author Haitao Jiang, Yifan Liu, Yanbin Chang, Wei Zhang, Xiaogang Xiong, Hui Cheng† End-to-end real-to-real infrastructure: Independently built teleoperation, data collection, and π0.5/Diffusion Policy imitation-learning workflows from scratch for UR5e, a custom wrist, and different end effectors, using equipment shared by RAPID (Prof. Hui Cheng) and MMLab (Prof. Ping Luo). Supported four configurations—Wuji hand, custom wrist + Wuji hand, gripper, and custom wrist + gripper—for fixed-versus-enabled wrist experiments. Teleoperation: Used a SpaceMouse to control the 6-DoF UR5e, wuji-retargeting (the official adaptation of dex-retargeting) for the 20-DoF Wuji hand, and a custom master wrist built by a senior lab member for the 2-DoF follower wrist. Data collection: Frequent jumps in thumb–index distance during grasping prompted replacing real-time wuji-retargeting with keyboard-selected gesture presets, reducing control complexity and improving data stability. Integrated motion planning and saved key poses for rapid homing and preset-pose switching, reserving manual teleoperation for difficult subtasks. Built web-based visualization and hand-temperature alerts. Compared with the conventional SpaceMouse/dex-retargeting workflow, this process enabled inexperienced operators to collect 40+ successful demonstrations in 30 minutes. Imitation learning: Investigated grasp misalignment and weak generalization during Wuji-hand picking. Disabled camera inputs one at a time and found that removing one view barely changed policy trajectories. Added training perturbations and random camera/state input dropout; the retrained policy completed the pick test task." width="900"></picture>
-<br>
-<a href="https://github.com/YifanLiu-AI/slai-manipulation"><img src="assets/serif-compact/link-lehome-1.svg" alt="Code" height="20"></a><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/lehome-mobile-cv-sync.svg"><img src="assets/serif-compact/lehome-cv-sync.svg" alt="ICRA 2026 LeHome Challenge November 2025–May 2026 · Ebtech-MIAA; final rank: #17 Bimanual garment folding: Contributed rollout-data augmentation and policy tuning to the team&#x27;s X-VLA imitation-learning pipeline. The initial submission ranked 2nd globally; the final team rank was 17th. Baseline selection: Trained and evaluated Diffusion Policy and X-VLA; selected X-VLA based on baseline success rates and compute requirements. Closed-loop tuning: Built an automated training, closed-loop evaluation, and configuration-adjustment pipeline after observing that lower loss could yield lower success. At 30k training steps and 60 evaluation episodes per setting, augmentation limits of 0, 1, 2, and 3 yielded success rates of 76.67%, 86.67%, 80%, and 78.33%, respectively. Selected one augmentation, improving long-sleeve success on training-set scenarios from 76.67% to 86.67%. Data flywheel: The official dataset provides 25 demonstrations for each of 40 seen garments; limited data hindered generalization. Adding low-quality simulation demonstrations collected by human experts through master-arm teleoperation reduced success. Independently developed a multi-round RFT data flywheel that fed policy rollouts back into training. Under compute constraints, the team generated roughly 100 rollout trajectories, achieving success-rate gains of 20% on the training set and 2% on the test set. The champion&#x27;s post-competition report described similar components using tens of thousands of rollouts. Trajectory filtering: Clustered rollout episodes by completion time and reward to reduce redundant successful trajectories while retaining longer successes with corrective behavior." width="900"></picture>
-<br>
-<a href="https://lehome-challenge.com/"><img src="assets/serif-compact/link-lehome-0.svg" alt="Challenge website" height="20"></a> &nbsp; <a href="https://github.com/YifanLiu-AI/lehome-challenge"><img src="assets/serif-compact/link-lehome-1.svg" alt="Code" height="20"></a><br>
-</div>
-<br>
+I'm looking for PhD or MPhil opportunities in robotics.
 
-<div>
-<img src="assets/section-skills-compact.svg" alt="Skills" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/skills-mobile.svg"><img src="assets/serif-compact/skills.svg" alt=" Simulation &amp; Robot Learning: Isaac Lab / Isaac Sim, π0.5, Diffusion Policy; SFT, RFT, data flywheels. Real Robots: Real-to-real, real-to-sim, SpaceMouse teleoperation &amp; data collection, dex-retargeting. Robot Platforms: Manipulators: LeRobot SO-101, AgileX PiPER, UR5e; Dexterous Hand: Wuji Hand1. Agent Collaboration: Claude Code, Codex." width="900"></picture>
-<br>
-</div>
-<br>
+<img src="assets/section-experience-compact.svg" alt="Experience" width="900">
 
-<div>
-<img src="assets/section-education-compact.svg" alt="Education" width="900"><br>
-<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/YifanLiu-AI/YifanLiu-AI/main/assets/serif-compact/education-mobile.svg?v=honors-20261029"><img src="assets/serif-compact/education.svg?v=honors-20261029" alt="South China University of Technology School of Mechanical and Automotive Engineering · B.Eng. candidate September 2024–June 2028 (expected) 2026.08: National Safety Science and Engineering Practice Innovation Competition (Software Track), National Third Prize | Team Lead 2026.05: ICRA 2026 LeHome Challenge (Simulation), Global #17 | Ebtech-MIAA 2026.10: NeurIPS 2026 RoboSyn Challenge (Simulation), Global #11 | MIAA-HCC 2026–present: Undergraduate Innovation Training Project, National-level project approval | Core Member 2025–2026: Undergraduate Innovation Training Project, National-level project approval | Core Member" width="900"></picture>
-<br>
-</div>
-<br>
+**Shanghai Jiao Tong University**<br>
+<sub>DengLab · Research intern · Oct 2026</sub><br>
+Mentored by [Zhijie Deng](https://thudzj.github.io/)<br>
+Collaborated with [Jianbo](https://github.com/88runaway)
 
-<a href="https://github.com/YifanLiu-AI/YifanLiu-AI/blob/main/PROFILE_CONTENT.md"><img src="assets/serif-compact/link-text-version.svg" alt="Text version" height="20"></a>
+**South China University of Technology**<br>
+<sub>MIAA Lab · Research intern · Nov 2025–May 2026</sub><br>
+Mentored by [Huiping Zhuang](https://www2.scut.edu.cn/wusie_en/2022/0712/c25923a490131/page.htm)<br>
+Collaborated with [Zepeng](https://oplisty.github.io/) and [Yinuo](https://innovationasuna.github.io/)
+
+**Shenzhen Loop Area Institute**<br>
+<sub>RAPID Lab · Research intern · Jun–Sep 2026</sub><br>
+Mentored by [Hui Cheng](https://www.slai.edu.cn/en/teacher/530)<br>
+Collaborated with [Haitao](https://github.com/Robojiang)
+
+**The Hong Kong Polytechnic University**<br>
+Mentored by [Wentao Zhu](https://wentao.live/)<br>
+Collaborated with [Chengtai](https://wozhendetainanle.github.io/) and [Yangyi](https://yangyi-guo.github.io/)
+
+<img src="assets/section-projects-compact.svg" alt="Projects" width="900">
+
+### SLA-TriMix
+
+**NeurIPS 2026 Workshop** · Oral presentation<br>
+<sub>December 2026 · Team MIAA-HCC</sub>
+
+We used 565 real demonstrations to guide the generation of 9,000 synthetic trajectories across ten bimanual tasks. Our three-stage training schedule combined synthetic training, real-world adaptation and task-specific fine-tuning.
+
+[Report](https://arxiv.org/abs/2612.14281) · [NeurIPS program](https://nips.cc/virtual/2026/181226) · [Code](https://github.com/innovationasuna/SLA-TriMix)
+
+### RoboSyn Challenge
+
+**NeurIPS 2026** · 3rd worldwide<br>
+<sub>August–October 2026 · MIAA-HCC</sub>
+
+I co-led MIAA-HCC and worked on policy evaluation, failure diagnosis and motion planning. Our team completed 106 of 200 trials in the real-robot finals (53% success).
+
+[Challenge](https://robosyn-bench.net/) · [Competition fork](https://github.com/YifanLiu-AI/RoboSynChallenge) · [Checkpoints](https://huggingface.co/innovationasuna/robosynchallenge-checkpoint)
+
+### TwinPath Wrist
+
+**ICRA 2027** · Under review<br>
+<sub>June–September 2026 · Main conference submission · Second author</sub>
+
+I built the teleoperation, data collection and imitation learning pipeline for experiments comparing a fixed wrist with an active wrist on a UR5e robot.
+
+[Code](https://github.com/YifanLiu-AI/slai-manipulation)
+
+### LeHome Challenge
+
+**ICRA 2026** · 17th worldwide<br>
+<sub>November 2025–May 2026 · Ebtech-MIAA · Simulation track</sub>
+
+I developed a training and evaluation loop for bimanual garment folding. On long-sleeve training scenarios, tuning data augmentation improved success from 76.7% to 86.7%.
+
+[Official challenge](https://github.com/lehome-official/lehome-challenge) · [Code](https://github.com/YifanLiu-AI/lehome-challenge)
+
+<img src="assets/section-skills-compact.svg" alt="Skills" width="900">
+
+- **Simulation & Robot Learning:** Isaac Lab / Isaac Sim, π0.5, Diffusion Policy, SFT, RFT, data flywheels.
+- **Real Robots:** Real-to-real, real-to-sim, SpaceMouse teleoperation & data collection, dex-retargeting.
+- **Robot platforms** · LeRobot SO-101, AgileX PiPER, UR5e and Wuji Hand1.
+- **Agent Collaboration:** Claude Code, Codex.
+
+<img src="assets/section-education-compact.svg" alt="Education" width="900">
+
+**South China University of Technology**<br>
+School of Mechanical and Automotive Engineering · B.Eng. candidate<br>
+**September 2024–June 2028 (expected)**
+
+- **Dec 2026** · NeurIPS RoboSyn Challenge, 3rd worldwide in the real-robot finals · MIAA-HCC
+- **Oct 2026** · NeurIPS RoboSyn Challenge, 11th worldwide in simulation · MIAA-HCC
+- **Aug 2026** · National Safety Science and Engineering Practice Innovation Competition, Software Track · National Third Prize · Team lead
+- **May 2026** · ICRA LeHome Challenge, 17th worldwide in simulation · Ebtech-MIAA
+- **2026–present** · Undergraduate Innovation Training Project · National-level approval · Core member
+- **2025–2026** · Undergraduate Innovation Training Project · National-level approval · Core member
