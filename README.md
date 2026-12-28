@@ -1,14 +1,14 @@
-<p><img src="assets/header-halftone-floating.svg" alt="Yifan Liu — Robot learning and manipulation" width="900"></p>
+# Yifan Liu
 
 [Website](https://yifanliu-ai.github.io/) · [Email](mailto:yifanliu.ai@gmail.com) · [Research details](https://github.com/YifanLiu-AI/YifanLiu-AI/blob/main/PROFILE_CONTENT.md) · [Education and honors](https://github.com/YifanLiu-AI/YifanLiu-AI/blob/main/PROFILE_CONTENT.md#education-and-honors)
 
-<img src="assets/section-about-compact.svg" alt="About" width="900">
+## About
 
 I'm a mechanical engineering undergraduate at **South China University of Technology** (Class of 2028). I work on **robot manipulation**. I study how agents can use vision-language-action models to control robots.
 
 I'm looking for PhD or MPhil opportunities in robotics.
 
-<img src="assets/section-experience-compact.svg" alt="Experience" width="900">
+## Experience
 
 **Shanghai Jiao Tong University**<br>
 <sub>DengLab · Research intern · Oct 2026</sub><br>
@@ -29,7 +29,7 @@ Collaborated with [Haitao](https://github.com/Robojiang)
 Mentored by [Wentao Zhu](https://wentao.live/)<br>
 Collaborated with [Chengtai](https://wozhendetainanle.github.io/) and [Yangyi](https://yangyi-guo.github.io/)
 
-<img src="assets/section-projects-compact.svg" alt="Projects" width="900">
+## Projects
 
 ### SLA-TriMix
 

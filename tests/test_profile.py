@@ -37,8 +37,20 @@ class Profile(unittest.TestCase):
     def test_asset_references(self):
         profile = render(SOURCE)
         check_assets(profile)
-        with self.assertRaisesRegex(ValueError, "Missing artwork"):
+        with self.assertRaisesRegex(ValueError, "Missing profile source"):
             check_assets(profile, Path(__file__).parent)
+        with self.assertRaisesRegex(ValueError, "Missing artwork"):
+            check_assets('<img src="assets/missing.png">', Path(__file__).parent)
+
+    def test_the_profile_works_without_images(self):
+        profile = render(SOURCE)
+        headings = [line for line in profile.splitlines() if line.startswith(("# ", "## "))]
+        self.assertEqual(headings, ["# Yifan Liu", "## About", "## Experience", "## Projects"])
+        self.assertNotIn("<img", profile)
+        self.assertNotIn(".svg", profile)
+        self.assertNotIn("![", profile)
+        self.assertIn("robot manipulation", profile)
+        self.assertIn("The Hong Kong Polytechnic University", profile)
 
     def test_a_duplicate_heading_is_not_silently_discarded(self):
         with self.assertRaises(ValueError):

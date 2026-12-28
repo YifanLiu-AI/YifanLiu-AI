@@ -4,24 +4,14 @@ from __future__ import annotations
 
 import argparse
 import re
-from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FULL = "https://github.com/YifanLiu-AI/YifanLiu-AI/blob/main/PROFILE_CONTENT.md"
-BANNER = "assets/header-halftone-floating.svg"
-ART = {
-    "About": ("about", "About"),
-    "Projects": ("projects", "Projects"),
-    "Research and internship experience": ("experience", "Experience"),
-}
+LABELS = {"Research and internship experience": "Experience"}
 HONORS = "Education and honors"
 SECTIONS = ["About", "Research and internship experience", "Projects", HONORS]
-
-
-def image(path: str, title: str) -> str:
-    return f'<img src="{path}" alt="{escape(title)}" width="900">'
 
 
 def render(source: str) -> str:
@@ -52,16 +42,16 @@ def render(source: str) -> str:
         f"[Research details]({FULL}) · [Education and honors]({FULL}#education-and-honors)",
         contact,
     )
-    banner = image(BANNER, title[2:] + " — Robot learning and manipulation")
-    result = [f"<p>{banner}</p>", nav]
+    result = [title, nav]
     for name in SECTIONS[:-1]:
-        slug, label = ART[name]
-        result.append(image(f"assets/section-{slug}-compact.svg", label))
-        result.append(body[name])
+        result.extend([f"## {LABELS.get(name, name)}", body[name]])
     return "\n\n".join(result) + "\n"
 
 
 def check_assets(content: str, root: Path = ROOT) -> None:
+    # Also validate local links when checking a previous, image-based profile.
+    if FULL in content and not (root / "PROFILE_CONTENT.md").is_file():
+        raise ValueError("Missing profile source: PROFILE_CONTENT.md")
     for name in re.findall(r'<img src="([^"]+)"', content):
         path = root / name
         if not path.is_file() or not path.stat().st_size:
@@ -81,7 +71,7 @@ def main() -> int:
         if not readme.is_file() or readme.read_text(encoding="utf-8") != rendered:
             print("Update PROFILE_CONTENT.md, then run python3 scripts/profile.py")
             return 1
-        print("Profile text and local artwork are in sync.")
+        print("Profile and research details are in sync.")
     else:
         readme.write_text(rendered, encoding="utf-8")
     return 0
