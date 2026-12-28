@@ -16,9 +16,8 @@ ART = {
     "Projects": ("projects", "Projects"),
     "Research and internship experience": ("experience", "Experience"),
 }
-TOOLS = "Try the tools"
 HONORS = "Education and honors"
-SECTIONS = ["About", "Projects", TOOLS, "Research and internship experience", HONORS]
+SECTIONS = ["About", "Research and internship experience", "Projects", HONORS]
 
 
 def image(path: str, title: str) -> str:
@@ -46,21 +45,18 @@ def render(source: str) -> str:
             or (target.scheme == "mailto" and "@" in target.path)
         ):
             raise ValueError(f"Use a full HTTPS or email link: {url}")
-    if "](https://github.com/YifanLiu-AI)" not in contact:
+    if contact.count("[GitHub profile](https://github.com/YifanLiu-AI)") != 1:
         raise ValueError("The text version needs a link to the GitHub profile")
     nav = re.sub(
         r"\[GitHub profile\]\(https://github.com/YifanLiu-AI\)",
-        f"[Education and honors]({FULL}#education-and-honors) · [Text version]({FULL})",
+        f"[Research details]({FULL}) · [Education and honors]({FULL}#education-and-honors)",
         contact,
     )
     banner = image(BANNER, title[2:] + " — Robot learning and manipulation")
     result = [f"<p>{banner}</p>", nav]
     for name in SECTIONS[:-1]:
-        if name == TOOLS:
-            result.append("### " + name)
-        else:
-            slug, label = ART[name]
-            result.append(image(f"assets/section-{slug}-compact.svg", label))
+        slug, label = ART[name]
+        result.append(image(f"assets/section-{slug}-compact.svg", label))
         result.append(body[name])
     return "\n\n".join(result) + "\n"
 

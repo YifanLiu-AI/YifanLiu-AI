@@ -12,14 +12,23 @@ class Profile(unittest.TestCase):
             render(SOURCE), (ROOT / "README.md").read_text(encoding="utf-8")
         )
 
-    def test_project_text_and_tools_survive(self):
+    def test_research_experience_and_projects_keep_their_content_and_order(self):
         profile = render(SOURCE)
-        section = SOURCE.split("## Projects\n\n", 1)[1].split(
-            "\n\n## Try the tools", 1
-        )[0]
-        self.assertIn(section, profile)
-        self.assertIn("RecordingCheck.html", profile)
-        self.assertIn("robosyn-motion#try-the-comparison", profile)
+        _, rest = SOURCE.split("## Research and internship experience\n\n", 1)
+        history, rest = rest.split("\n\n## Projects\n\n", 1)
+        projects = rest.split("\n\n## Education and honors", 1)[0]
+        self.assertLess(profile.index(history), profile.index(projects))
+        for title in ("SLA-TriMix", "RoboSyn Challenge", "TwinPath Wrist", "LeHome Challenge"):
+            self.assertIn("### " + title, profile)
+        self.assertIn("https://github.com/YifanLiu-AI/slai-manipulation)", profile)
+        self.assertIn("https://github.com/YifanLiu-AI/lehome-challenge)", profile)
+
+    def test_contact_and_full_research_link_survive(self):
+        profile = render(SOURCE)
+        self.assertIn("[Research details](", profile)
+        self.assertIn("[Email](mailto:", profile)
+        with self.assertRaisesRegex(ValueError, "link to the GitHub profile"):
+            render(SOURCE.replace("[GitHub profile]", "[Changed]"))
 
     def test_honors_link_lands_on_the_full_version(self):
         self.assertIn("PROFILE_CONTENT.md#education-and-honors", render(SOURCE))

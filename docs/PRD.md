@@ -1,20 +1,18 @@
-# A research profile a reader can explore
+# Maintaining Yifan’s research profile
 
 [![Profile checks](https://github.com/YifanLiu-AI/YifanLiu-AI/actions/workflows/profile.yml/badge.svg)](https://github.com/YifanLiu-AI/YifanLiu-AI/actions/workflows/profile.yml)
 
-A reader arriving from a paper should be able to tell what Yifan worked on, where each result came from and how to try the tools. A prospective collaborator should be able to find contact details and the full education record even when images are unavailable.
+The [profile](../README.md) introduces Yifan’s work in robot manipulation. Readers can follow a project to its report, code, checkpoints or competition archive. A prospective collaborator can see the labs, mentors and collaborators involved, then use the email link at the top.
 
-## Reading paths
+## Update the profile
 
-- [The profile](../README.md) leads with research interests and projects. The paper, code, competition results and archived work stay next to their respective descriptions.
-- The recording viewer and collection log example offer two small experiments. The inputs are synthetic. The real-robot competition outcome and training-scenario results stay with their own projects.
-- [The text version](../PROFILE_CONTENT.md) includes projects, affiliations, education and honors in plain Markdown.
+Edit [PROFILE_CONTENT.md](../PROFILE_CONTENT.md). It doubles as a text version of the profile, including the education and honors list. Keep the experience section before the projects, and give each project a short account of the research question or result and Yifan’s contribution.
 
-## Editing
+When updating a result, include its evaluation setting. The real-robot finals, simulation rankings and success rates on training scenarios measure different things. Keep a paper under review labeled as such until the authors confirm a decision.
 
-Edit `PROFILE_CONTENT.md`. Keep the team, dates, authorship, publication status, task and evaluation setting attached to the relevant result. Keep contact details in the opening paragraph. Use full HTTPS links so the text still works outside the repository.
+## Preview and check
 
-Run these commands at the repository root with Python 3.10 or later. No dependencies are required.
+Run these commands from the repository root with Python 3.10 or later. The renderer uses the standard library.
 
 ```sh
 python3 scripts/profile.py
@@ -22,5 +20,4 @@ python3 scripts/profile.py --check
 python3 -m unittest discover -s tests
 ```
 
-The first command writes the profile README. The second checks that the two versions agree and the artwork is present. Tests cover the project text, navigation and missing assets. Before changing a publication status or a score, check it against the original source. Review external links in a browser when their destinations change.
-
+The first command regenerates the README using the local banner and section artwork. The check compares the rendered text and verifies that the files exist. The tests cover section order, names, research links and navigation between the two views. Review changes to external links and publication details against the relevant sources before publishing.
